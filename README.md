@@ -1,19 +1,21 @@
 # Hi, I'm Omar Shibl 👋
 
-### Computer Systems Engineer | Systems Architecture & Verification
-BSc Candidate in Computer Systems Engineering at MSA University (partnered with the University of Greenwich, UK).  
-Focused on **distributed systems architectures**, **discrete workflow modeling $G=(N,E)$**, and **state-transition verification**.
+### Computer Systems Engineering Student | MSA University
+Focused on **Distributed Systems**, **Process Modeling**, and **Automated Verification**.
 
 ---
 
 ### 🔬 Research & Key Projects
 
-* **[Graph-Based Workflow Modeling for Enterprise Systems](https://github.com/oma452)**  
-  Lead author of a discrete graph framework $G = (N, E)$ modeling multi-stage process dependencies and state-transition invariants to eliminate coordination latency.
-* **[Shibl Factory ERP Demonstrator](https://github.com/oma452)**  
+* **[Shibl Factory ERP Demonstrator](https://github.com/oma452/ERP)**  
   End-to-end discrete manufacturing reference pipeline with an automated synthetic validation engine (`seed_factory.py`) to enforce state-transition constraints and dry-run execution checks.
-* **LearNova — AI Educational Workflow Platform**  
+
+* **Graph-Based Workflow Modeling for Enterprise Systems** (Research Draft)  
+  Lead author of a discrete graph framework $G = (N, E)$ modeling multi-stage process dependencies and state-transition invariants to eliminate coordination latency.
+
+* **LearNova — AI Educational Platform**  
   Stateful multi-agent evaluation workflows using LangGraph, Celery, Redis, FastAPI, and PGVector.
+
 * **Full-Stack Application Engines**  
   Modular services and containerized environments built with Laravel, React, Docker, and MySQL.
 
@@ -29,5 +31,5 @@ Focused on **distributed systems architectures**, **discrete workflow modeling $
 ---
 
 ### 📫 Connect
-* **Email:** [omarshibl.w.2004@gmail.com](mailto:omarshibl.w.2004@gmail.com) | [omar.mohamed190@msa.edu.eg](mailto:omar.mohamed190@msa.edu.eg)
+* **Email:** omarshibl.w.2004@gmail.com | omar.mohamed190@msa.edu.eg
 * **LinkedIn:** [Omar Shibl](https://www.linkedin.com/in/omar-shibl-1a9698324/)
